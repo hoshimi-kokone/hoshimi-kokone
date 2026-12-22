@@ -1,16 +1,20 @@
-## Hi there 👋
+# 🚀 Welcome to my profile
 
-<!--
-**hoshimi-kokone/hoshimi-kokone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Languages |
+| :--- | :--- |
+| **Programming** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=FFD43B" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=F29111" /> |
+
+---
+
+### 👨‍💻 About Me
+
+> **Current Occupation:** Open to opportunities  
+> **Passion:** Deep Learning · Deep Neural Networks enthusiast 🧠
+* 💬 **Let's Talk:** If you also like **deep learning**, welcome to communicate with me!
+* 📫 **Contact Me:** [2315026650@qq.com](mailto:2315026650@qq.com)
+
+
+---
